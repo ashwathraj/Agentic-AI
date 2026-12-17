@@ -22,7 +22,7 @@ To help a beginner understand, by comparing the two sides on the same input, wha
 1. Download `refund-desk-demo.html` and put it in its own folder.
 2. Open a terminal in that folder and run `python3 -m http.server 8000` (on Windows, `python -m http.server 8000`).
 3. Open `http://localhost:8000/refund-desk-demo.html` in Chrome or Edge.
-4. Paste your Sarvam API key into the key box. It is kept only in the open page and is never saved or sent anywhere except to Sarvam.
+4. Paste your LLM API key into the key box. It is kept only in the open page and is never saved or sent anywhere except to Sarvam.
 5. Click **Test key**, then try a sample message and press **Send to both**.
 
 Opening the file directly (`file://`) can cause "Failed to fetch" errors in some browsers, which is why the local server is recommended.
